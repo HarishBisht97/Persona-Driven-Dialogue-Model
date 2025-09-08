@@ -1,0 +1,12 @@
+__pycache__
+Datasets/Neural-Dialogue-Generation/
+Datasets/OpenSubtitles/Files/
+Datasets/OpenSubtitles/*.txt
+Datasets/Wikitext/
+Model\ Weights/
+Results/
+Pre_Train/Not\ Working
+Pre_Train/*.pt
+Pre_Train/*.txt
+Pre_Train/*.png
+persona_pre_train.sh

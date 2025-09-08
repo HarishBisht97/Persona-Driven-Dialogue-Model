@@ -1,0 +1,6 @@
+torch
+torchvision
+nltk
+gensim
+matplotlib
+pandas
